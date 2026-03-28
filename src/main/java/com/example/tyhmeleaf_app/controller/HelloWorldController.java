@@ -12,7 +12,7 @@ public class HelloWorldController {
 
     //metoda pentru a afisa formularul HTML initial
 
-    @RequestMapping("/showForm")
+    @GetMapping("/showForm")
     public String showForm() {
         return "helloworld-form";
     }
@@ -23,7 +23,7 @@ public class HelloWorldController {
         return "helloworld";
     }
 
-    @RequestMapping("/greetingNewForm")
+    @GetMapping("/greetingNewForm")
     public String generateGreeting(@RequestParam("studentName") String theName, Model model) {
 
         //retrieve the request param from the HTML
